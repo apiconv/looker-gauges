@@ -1,0 +1,25 @@
+{
+  "visualization": {
+    "id": "gaugesByPersona",
+    "name": "Gauges por Persona (dinámico)",
+    "description": "Dibuja un gauge por persona con filtros nativos (Mes/Jefatura).",
+    "logoUrl": "https://www.gstatic.com/analytics-lego/svg/ic_gauge_black_48px.svg",
+    "component": { "script": "index.js", "css": "" },
+    "data": {
+      "metrics": [{ "id": "rotacion", "name": "Rotación %", "required": true }],
+      "dimensions": [{ "id": "persona", "name": "Persona", "required": true }]
+    },
+    "style": {
+      "min": { "name": "Mínimo (%)", "value": 0 },
+      "max": { "name": "Máximo (%)", "value": 100 },
+      "thresholds": { "name": "Umbrales (coma)", "value": "30,60" },
+      "maxCards": { "name": "Máx. gauges a mostrar", "value": 24 },
+      "gap": { "name": "Espacio entre tarjetas (px)", "value": 12 },
+      "showPercentSign": { "name": "Mostrar %", "value": true },
+      "topN": { "name": "Top N por Rotación (0 = sin tope)", "value": 0 },
+      "sortDesc": { "name": "Ordenar por Rotación desc", "value": true }
+    },
+    "options": { "disableInteractivity": false },
+    "language": "es"
+  }
+}
